@@ -1,0 +1,4 @@
+music21
+plotly
+numpy
+matplotlib
